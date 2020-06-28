@@ -15,7 +15,7 @@ Aqui você vai encontrar informações de como gerar a sua assinatura e adiciona
 	 * Se tudo ocorreu como esperado, o seguinte alerta deve aparecer:  ![image](https://user-images.githubusercontent.com/23709916/85935742-64aa2c00-b8ca-11ea-8230-2f2851711edd.png)
 
 
-### Utilizando no Gmail 📧
+### Utilizando no Gmail
 
 1. No Gmail, clique no ícone de engrenagem (⚙️) na parte superior direita e depois em `Ver todas as configurações`
 	* ![image](https://user-images.githubusercontent.com/23709916/85935826-1a757a80-b8cb-11ea-8160-96d51553136b.png)
@@ -32,5 +32,5 @@ Aqui você vai encontrar informações de como gerar a sua assinatura e adiciona
 	 * ![image](https://user-images.githubusercontent.com/23709916/85935963-a1772280-b8cc-11ea-98b4-e3ee897a8eff.png)
 
 ***Pronto!***
-### Feedback 🐪
+### Feedback
 Seu feedback é muito importanto para nós! Por favor, nos diga a sua opinião, ou reporte um bug [nesta página](link). 
