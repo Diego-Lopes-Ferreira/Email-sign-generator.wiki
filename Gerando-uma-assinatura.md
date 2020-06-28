@@ -31,4 +31,4 @@ Aqui você vai encontrar informações de como gerar a sua assinatura e adiciona
 
 ***Pronto!***
 ### Feedback
-Seu feedback é muito importanto para nós! Por favor, nos diga a sua opinião, ou reporte um bug [nesta página](link). 
+Seu feedback é muito importanto para nós! Por favor, nos diga a sua opinião, ou reporte um bug [nesta página](https://app.pipefy.com/public/form/VKgdnGTt). 
