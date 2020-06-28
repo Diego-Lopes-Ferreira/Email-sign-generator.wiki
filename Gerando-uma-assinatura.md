@@ -1,5 +1,3 @@
-
-# Gerando uma assinatura
 Olá, muito obrigado por usar nosso gerador de assinaturas!
 Aqui você vai encontrar informações de como gerar a sua assinatura e adicionar ao Gmail. O processo pode variar se você usa outro client de email, como o Outlook, porém, o processo deve ser parecido para todos. 
 ## Sumário
